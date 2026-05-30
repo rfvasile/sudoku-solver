@@ -1,0 +1,45 @@
+# Editor and OS cruft
+*~
+.#*
+*.swp
+*.swo
+.DS_Store
+
+# C and C++ build outputs
+*.o
+*.obj
+*.d
+*.a
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+
+# Generated OCaml artifacts
+*.cmi
+*.cmx
+
+# CMake and test build byproducts
+**/CMakeFiles/
+**/CMakeCache.txt
+**/CTestTestfile.cmake
+**/cmake_install.cmake
+
+# Logs and temporary runtime output
+*.log
+
+# LaTeX build byproducts if reports are regenerated locally
+*.aux
+*.bbl
+*.blg
+*.dvi
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.pdf~
+*.ps
+*.synctex.gz
+*.toc
