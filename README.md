@@ -1,6 +1,6 @@
 # Sudoku SAT Solver
 
-An old university project that solves Sudoku by encoding the puzzle as SAT and running a custom solver through a GTKmm desktop UI.
+An university project that solves Sudoku by encoding the puzzle as SAT and running a custom solver through a GTKmm desktop UI. The presentation is [available here](https://www.youtube.com/watch?v=7CTbrR_3XPg).
 
 ## Requirements
 
