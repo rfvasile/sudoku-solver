@@ -1,6 +1,6 @@
 # Sudoku SAT Solver
 
-An university project that solves Sudoku by encoding the puzzle as SAT and running a custom solver through a GTKmm desktop UI. The report is [here](./docs/report.pdf) and the presentation is [here](https://www.youtube.com/watch?v=7CTbrR_3XPg).
+An project that solves Sudoku by encoding the puzzle into SAT and running a custom CDCL SAT solver to find the solutions. The report is [here](./docs/report.pdf) and the presentation is [here](https://www.youtube.com/watch?v=7CTbrR_3XPg).
 
 ## Requirements
 
